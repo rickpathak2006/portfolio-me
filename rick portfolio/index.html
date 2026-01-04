@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RICK PATHAK | Futuristic Anime Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor"></div>
+
+<!-- System Button -->
+<button id="panelToggle" class="panel-toggle">☰ SYSTEM</button>
+
+<!-- Background -->
+<div class="bg-grid"></div>
+<div class="orb cyan"></div>
+<div class="orb purple"></div>
+
+<!-- Command Palette -->
+<div id="commandPalette" class="command">
+  <input id="cmdInput" placeholder="Type a command…" />
+  <p>projects | github | resume | contact</p>
+</div>
+
+<!-- HERO -->
+<section class="hero reveal">
+  <img src="assets/avatar.png" class="avatar">
+  <h1 class="glow">RICK PATHAK</h1>
+  <p class="subtitle">⚡ Software • 🤖 AI • 🎓 Student</p>
+
+  <div class="hero-btns">
+    <a href="resume.pdf" download class="btn">📄 Resume</a>
+    <button class="btn outline" onclick="persona('anime')">⚔ Anime</button>
+    <button class="btn outline" onclick="persona('pro')">💼 Recruiter</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="card reveal">
+  <h2>About Me</h2>
+  <p>
+    Software & AI student passionate about futuristic applications,
+    intelligent systems, and anime-inspired interfaces.
+  </p>
+</section>
+
+<!-- TIMELINE -->
+<section class="card reveal">
+  <h2>📜 Journey Timeline</h2>
+  <div class="timeline">
+    <div class="node"><span>🎓 Education</span><p>Computer Science</p></div>
+    <div class="node"><span>💼 Internship</span><p>Web Development Intern</p></div>
+    <div class="node"><span>🚀 Now</span><p>Building AI & futuristic projects</p></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="card reveal">
+  <h2>Skill Power Levels</h2>
+
+  <div class="skill">
+    <span title="AI systems, automation, logic">Python</span>
+    <div class="bar"><div style="width:90%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span title="OOP, backend logic">Java</span>
+    <div class="bar"><div style="width:85%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span title="UI, UX, animation">Web Development</span>
+    <div class="bar"><div style="width:88%"></div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="card reveal">
+  <h2>Projects</h2>
+
+  <div class="projects">
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">🌐 Portfolio</div>
+        <div class="flip-back">
+          HTML • CSS • JS<br>
+          <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">🤖 AI Systems</div>
+        <div class="flip-back">
+          Python • ML Basics<br>
+          <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GITHUB -->
+<section class="card reveal">
+  <h2>🐙 GitHub Overview</h2>
+
+  <img class="github-card"
+    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight">
+
+  <img class="github-card"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight">
+
+  <img class="github-card"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night">
+</section>
+
+<!-- HOLOGRAM STATS -->
+<section class="card reveal">
+  <h2>🔮 Hologram Stats</h2>
+  <p>Repositories: 20+</p>
+  <p>Languages: 6+</p>
+  <p>Internship: Completed</p>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="card reveal">
+  <h2>🏆 Achievements</h2>
+  <ul>
+    <li>First Internship Completed</li>
+    <li>Active GitHub Developer</li>
+    <li>AI & Software Learner</li>
+  </ul>
+</section>
+
+<!-- CONTACT -->
+<section class="card reveal">
+  <h2>Contact</h2>
+  <p>📧 your-email@example.com</p>
+  <p>🐙 <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">GitHub</a></p>
+  <p>🔗 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">LinkedIn</a></p>
+</section>
+
+<footer>© 2025 RICK PATHAK | Anime × Tech</footer>
+
+<!-- SLIDING PANEL -->
+<div id="infoPanel" class="info-panel">
+  <button id="closePanel">✕</button>
+  <h2>🧠 SYSTEM PROFILE</h2>
+  <p><b>Name:</b> RICK PATHAK</p>
+  <p><b>Role:</b> Software & AI Student</p>
+  <p><b>Email:</b> your-email@example.com</p>
+  <a href="resume.pdf" download class="panel-btn">⬇ Resume</a>
+</div>
+
+<!-- AI BOT -->
+<div class="ai-bot">
+  <p><b>SYSTEM:</b> Hello Rick</p>
+  <button onclick="aiReply('skills')">Skills</button>
+  <button onclick="aiReply('projects')">Projects</button>
+  <button onclick="aiReply('contact')">Contact</button>
+  <div id="aiText"></div>
+</div>
+
+<!-- RADAR -->
+<div id="radar"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
